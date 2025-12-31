@@ -1,0 +1,37 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "type": "cppbuild",
+            "label": "C/C++: cl.exe 生成活动文件 (OpenSSL)",
+            "command": "cl.exe",
+            "args": [
+                "/Zi",
+                "/EHsc",
+                "/nologo",
+                "/utf-8",
+                "/I",
+                "C:\\Program Files\\OpenSSL-Win64\\include",
+                "/Fo${workspaceFolder}\\build\\",
+                "/Fd${workspaceFolder}\\build\\",
+                "/Fe${workspaceFolder}\\build\\${fileBasenameNoExtension}.exe",
+                "${file}",
+                "/link",
+                "/LIBPATH:C:\\Program Files\\OpenSSL-Win64\\lib\\VC\\x64\\MD",
+                "libssl.lib",
+                "libcrypto.lib"
+            ],
+            "options": {
+                "cwd": "${fileDirname}"
+            },
+            "problemMatcher": [
+                "$msCompile"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "detail": "使用 MSVC 编译器和 OpenSSL 库进行编译"
+        }
+    ]
+}

@@ -1,0 +1,20 @@
+# 忽略编译输出目录
+build/
+
+# 忽略 MSVC 临时文件
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.sln
+*.vcxproj
+*.filters
+*.user
+
+# 忽略 VS Code 缓存
+.vscode/ipch/
+.vscode/msvc.json
+
+# 文书工作
+doc/
+report/
